@@ -1,0 +1,13 @@
+﻿  Main.cpp
+D:\AakarvaDev\ThirdParty\filament\libs\utils\include\utils\ImmutableCString.h(81,35): warning C4267: 'initializing': conversion from 'size_t' to 'uint32_t', possible loss of data
+  (compiling source file 'Core/Main.cpp')
+  
+  Renderer.cpp
+D:\AakarvaDev\ThirdParty\filament\libs\utils\include\utils\ImmutableCString.h(81,35): warning C4267: 'initializing': conversion from 'size_t' to 'uint32_t', possible loss of data
+  (compiling source file 'Renderer/Renderer.cpp')
+  
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 187 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  AakarvaEngine.vcxproj -> D:\AakarvaDev\Engine\AakarvaEngine\x64\Release\AakarvaEngine.exe
